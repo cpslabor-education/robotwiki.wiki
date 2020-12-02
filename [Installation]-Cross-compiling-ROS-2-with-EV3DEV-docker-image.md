@@ -79,7 +79,7 @@ cd ./ros2_foxy
 wget https://raw.githubusercontent.com/ros2/ros2/foxy/ros2.repos
 vcs import src < ros2.repos
 ```
-Assumingly, you will not need RVIZ2, image_tools and ROS1 bridge, COLCON_IGNORE these packages.
+Assumingly, you will not need RVIZ2, image_tools, visualization and ROS1 bridge, COLCON_IGNORE these packages.
 ```bash
 touch src/ros2/rviz/COLCON_IGNORE && touch src/ros2/rviz/AMENT_IGNORE
 touch src/ros2/demos/COLCON_IGNORE && touch src/ros2/demos/AMENT_IGNORE
@@ -93,8 +93,21 @@ touch src/ros2/rmw_connext/COLCON_IGNORE && touch src/ros2/rmw_connext/AMENT_IGN
 touch src/ros2/rmw_cyclonedds/COLCON_IGNORE && touch src/ros2/rmw_cyclonedds/AMENT_IGNORE
 touch src/eclipse-cyclonedds/COLCON_IGNORE && touch src/eclipse-cyclonedds/AMENT_IGNORE
 ```
-
-Start build:
+On ARMV7L mimick_vendor will not compile:
 ```bash
-colcon build --symlink-install
+touch src/ros2/mimick_vendor/COLCON_IGNORE && touch src/ros2/mimick_vendor/AMENT_IGNORE
+```
+
+Install packages:
+```bash
+sudo apt install -y libeigen3-dev liblog4cxx-dev python3-numpy
+```
+Install the following python3 packages:
+```
+sudo -H pip3 install lark
+```
+
+Start build (with testing OFF, it won't compile on ARMV7L due to ):
+```bash
+colcon build --merge-install --cmake-args -DBUILD_TESTING=OFF
 ```
