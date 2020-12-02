@@ -85,11 +85,13 @@ touch src/ros2/rviz/COLCON_IGNORE && touch src/ros2/rviz/AMENT_IGNORE
 touch src/ros2/demos/COLCON_IGNORE && touch src/ros2/demos/AMENT_IGNORE
 touch src/ros/ros_tutorials/COLCON_IGNORE && touch src/ros/ros_tutorials/AMENT_IGNORE
 touch src/ros2/ros1_bridge/COLCON_IGNORE && src/ros2/ros1_bridge/AMENT_IGNORE
+touch src/ros-visualization/COLCON_IGNORE && touch src/ros-visualization/AMENT_IGNORE
 ```
 You can ignore Connext and CycloneDDS if you will rely on FastRTPS:
 ```
 touch src/ros2/rmw_connext/COLCON_IGNORE && touch src/ros2/rmw_connext/AMENT_IGNORE
 touch src/ros2/rmw_cyclonedds/COLCON_IGNORE && touch src/ros2/rmw_cyclonedds/AMENT_IGNORE
+touch src/eclipse-cyclonedds/COLCON_IGNORE && touch src/eclipse-cyclonedds/AMENT_IGNORE
 ```
 
 Start build:
