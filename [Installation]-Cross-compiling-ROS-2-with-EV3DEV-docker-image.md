@@ -107,7 +107,7 @@ Install the following python3 packages:
 sudo -H pip3 install lark
 ```
 
-Start build (with testing OFF, it won't compile on ARMV7L due to ):
+Start build (with testing OFF, it won't compile on ARMV7L due to mimick_vendor):
 ```bash
 colcon build --merge-install --cmake-args -DBUILD_TESTING=OFF
 ```
