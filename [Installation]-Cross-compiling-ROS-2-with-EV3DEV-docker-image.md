@@ -111,3 +111,11 @@ Start build (with testing OFF, it won't compile on ARMV7L due to mimick_vendor):
 ```bash
 colcon build --merge-install --cmake-args -DBUILD_TESTING=OFF
 ```
+
+#### Additional commands on Beaglebone
+Install the following packages on the target device:
+```
+sudo apt install -y python3-pip python3-flake8 python3-netifaces python3-yaml
+sudo -H pip3 install lark
+sudo apt install -y libeigen3-dev liblog4cxx-dev python3-numpy
+```
