@@ -68,9 +68,7 @@ python3 -m pip install -U \
 sudo apt install --no-install-recommends -y \
   libasio-dev \
   libtinyxml2-dev
-# install Cyclone DDS dependencies
-sudo apt install --no-install-recommends -y \
-  libcunit1-dev
+
 ```
 Get ROS 2 code:
 ```bash
@@ -117,5 +115,14 @@ Install the following packages on the target device:
 ```
 sudo apt install -y python3-pip python3-flake8 python3-netifaces python3-yaml
 sudo -H pip3 install lark
-sudo apt install -y libeigen3-dev liblog4cxx-dev python3-numpy
+sudo apt install -y --no-install-recommends libasio-dev libeigen3-dev liblog4cxx-dev python3-numpy libtinyxml2-dev
+```
+If you get an error message like "Unable to get rem_wimplementation_identifier", explicitly define FastRTPS:
+```bash
+export RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+```
+Of course, feel free to add ROS2 setup to your .bashrc configuration:
+```
+echo "source ~/ros2_foxy_ws/install/setup.bash" >> ~/.bashrc
+echo "export RMW_IMPLEMENTATION=rmw_fastrtps_cpp" >> ~/.bashrc
 ```
