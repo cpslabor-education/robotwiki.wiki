@@ -27,3 +27,9 @@ In case you built a link, you can link it as the following:
 ```CMake
 target_link_libraries(test_${PROEJCT_NAME} ${PROJECT_NAME})
 ```
+## Add Eigen to your project
+Add Eigen to the project:
+```CMake
+find_package(Eigen3 REQUIRED)
+include_directories(${EIGEN3_INCLUDE_DIR})
+```
