@@ -12,3 +12,10 @@ Write the following lines at the end of the file (this will disable Unattended-U
 APT::Periodic::Update-Package-Lists "0";
 APT::Periodic::Unattended-Upgrade "0";
 ```
+
+### Add user to dialout group
+In order to apply the user access to serial connection (i.e. throug /dev/ttyUSB0) you can add the current user to the dialout group:
+```bash
+sudo adduser $USER dialout
+```
+This would allow the user to access to the serial ports without the need to provide ownership of those ports.
