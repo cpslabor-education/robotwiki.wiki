@@ -19,3 +19,9 @@ In order to apply the user access to serial connection (i.e. throug /dev/ttyUSB0
 sudo adduser $USER dialout
 ```
 This would allow the user to access to the serial ports without the need to provide ownership of those ports.
+
+### Disable accelerometer
+If you wish to disable the accelerometer (e.g. because you have a GamePad installed), you can disable with the followng bash command:
+```bash
+sudo modprobe -r hp_accel
+```
