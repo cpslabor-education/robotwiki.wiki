@@ -9,7 +9,7 @@ docker pull ev3dev/debian-buster-armhf-cross
 ```
 Tag the pulled system with a new tag, e.g:
 ```bash
-docker tag ev3dev/debian-buster-cross bb-cc
+docker tag ev3dev/debian-buster-armhf-cross bb-cc
 ```
 Start the container with mounted workspace:
 ```bash
