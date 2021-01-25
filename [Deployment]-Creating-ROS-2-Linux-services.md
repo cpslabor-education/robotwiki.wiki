@@ -22,6 +22,8 @@ Restart=on-failure
 WantedBy=multi-user.target
 Alias=laserscanner.service
 ```
+__NOTE:__ always check your system Python version (Python 3.7 or 3.8).
+
 Keep in mind, that these services should be placed in __/lib/systemd/system/__ folder. From further on, the _systemd_ commands could be used. 
 
 As a reminder, to enable a systemd service:
