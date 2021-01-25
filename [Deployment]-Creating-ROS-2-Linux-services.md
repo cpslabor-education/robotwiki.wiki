@@ -12,7 +12,7 @@ Description=ROS 2 SICK S300 service
 [Service]
 User=debian
 Environment="ROS_DOMAIN_ID=0"
-Environment="LD_LIBRARY_PATH=/opt/ros/robotom/install/lib:/opt/ros/foxy/lib"
+Environment="LD_LIBRARY_PATH=/opt/ros/robotom/lib:/opt/ros/foxy/lib"
 Environment="PYTHONPATH=/opt/ros/robotom/lib/python3.7/site-packages:/opt/ros/foxy/lib/python3.7/site-packages/"
 Environment="AMENT_PREFIX_PATH=/opt/ros/robotom:/opt/ros/foxy"
 ExecStart=/opt/ros/foxy/bin/ros2 run sick_s300_ros2 sick_s300_driver_node --ros-args -r /scan:=/robotkocsi0/scan --params-file /opt/ros/robotom/share/sick_s300_driver/configuration/sick_s300.yaml
