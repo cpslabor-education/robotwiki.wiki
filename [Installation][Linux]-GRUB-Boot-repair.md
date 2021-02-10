@@ -5,7 +5,7 @@ When you install Linux in some special configurations (most particularly multi-O
 Fortunately, there are many workarounds for this problem.
 
 ## Using Boot repair image
-A very convenient tool is an bootable image-based tool, Boot repair disk (https://sourceforge.net/projects/boot-repair-cd/files/). This tool detects common configuration problems with GRUB and attempts to resolve them.
+A very convenient tool is a bootable image-based tool, Boot repair disk (https://sourceforge.net/projects/boot-repair-cd/files/). This tool detects common configuration problems with GRUB and attempts to resolve them.
 
 The instructions are the following
 1. Download the image, flash to a bootable device (presumably an USB-key) with the tool of choice (e.g., Rufus, UUI)
