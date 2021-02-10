@@ -1,6 +1,6 @@
 # Boot repair tips and tricks
 
-When you install Linux in some special configurations (most particularly multi-OS systems), you may encounter problem with booting into any of the OS. This is caused by wrong GRUB installation/configuration. This problem is very frequent in NVME SSD-based configuration.
+When you install Linux in some special configurations (most particularly multi-OS systems), you may encounter problems with booting up into any of the installed OSs. This is most usually caused by wrong GRUB installation/configuration. This problem seems to be very frequent in NVME SSD-based configuration.
 
 Fortunately, there are many workarounds for this problem.
 
