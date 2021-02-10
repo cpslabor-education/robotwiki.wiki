@@ -16,6 +16,8 @@ If you want an overview, check out this [Quick reference for dummies](https://gi
   - [Overview of some frequently used Colcon concepts (cheat sheet)](https://github.com/robotlabor/robotwiki/wiki/%5BDevelopment%5D-ROS2-Colcon-cheat-sheet)
 
 # Installation
+- General Linux tips
+  - [Grub (Boot repair)](https://github.com/robotlabor/robotwiki/wiki/%5BInstallation%5D%5BLinux%5D-GRUB-Boot-repair)
 - [Tricks to get started with your ROS2 installation](https://github.com/robotlabor/robotwiki/wiki/%5BInstallation%5D-Installation-tricks-of-ROS-2)
 - [Cross compilation of ROS 2 Foxy on an EV3DEV (armhf) system, using ev3docker](https://github.com/robotlabor/robotwiki/wiki/%5BInstallation%5D-Cross-compiling-ROS-2-with-EV3DEV-docker-image)
 
