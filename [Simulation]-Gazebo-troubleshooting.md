@@ -1,6 +1,6 @@
 # Gazebo trobuleshooting
 
-## Camera not found
+## Camera plugin not found
 If you have installed the Gazebo simulator and the ROS plugins, then you try to load a robot you may get the following error:
 ```bash
 Failed to load plugin libgazebo_ros_camera.so: libCameraPlugin.so
