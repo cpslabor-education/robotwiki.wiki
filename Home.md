@@ -25,4 +25,7 @@ If you want an overview, check out this [Quick reference for dummies](https://gi
 The following pages may help you with progressing in simulation:
 - [Basic assumptions and things to do in ROS 2 simulation](https://github.com/robotlabor/robotwiki/wiki/%5BSimulation%5D-Considerations-for-simulation-under-ROS2)
 - [CoppeliaSim setup](https://github.com/robotlabor/robotwiki/wiki/%5BSimulation%5D-CoppeliaSim-ROS-2)
+- Gazebo
+  - [Some common tips & tricks](https://github.com/robotlabor/robotwiki/wiki/%5BSimulation%5D%5BGazebo%5D-Gazebo-simulation-in-ROS-2)
+  - [Troubleshooting](https://github.com/robotlabor/robotwiki/wiki/%5BSimulation%5D%5BGazebo%5D-Gazebo-troubleshooting)
  
