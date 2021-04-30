@@ -1,3 +1,6 @@
+# Install on latest ubuntu
+Note: as of 2021.04.30, these instructions have been tested for Ubuntu 20.04
+
 ## On host
 
 Install QEMU on host
@@ -11,7 +14,7 @@ docker tag arm64v8/ubuntu:latest ros2-cross-compile/arm64v8
 ```
 Start docker image
 ```bash
-docker run --rm -it -v /home/kyberszittya/robotlabor_ws/cross-ws/rpi-arm64/:/mnt/host -w /root ros2-cross-compile/arm64v8
+docker run --rm -it -v /home/user/cross-ws/:/mnt/host -w /root ros2-cross-compile/arm64v8
 ```
 
 ### Commands
@@ -101,4 +104,18 @@ pip3 install lark
 Initiate building of ROS 2:
 ```bash
 colcon build --merge-install
+```
+
+# Note on NVIDIA Jetson systems
+As of 2021.04.30, NVIDIA has not released JetPack for new Ubuntu releases (only 18.04 supported). Naturally, life must go on as ROS 2 Foxy is recommended for all new development.
+
+You can pull a 18.04 docker release, with the following command:
+```bash
+docker pull arm64v8/ubuntu:bionic
+docker tag arm64v8/ubuntu:bionic ros2-cross-compile/arm64v8:bionic
+```
+
+Start docker image
+```bash
+docker run --rm -it -v /home/user/cross-ws/:/mnt/host -w /root ros2-cross-compile/arm64v8:bionic
 ```
