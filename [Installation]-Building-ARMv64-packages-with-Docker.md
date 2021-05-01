@@ -14,7 +14,7 @@ docker tag arm64v8/ubuntu:latest ros2-cross-compile/arm64v8
 ```
 Start docker image
 ```bash
-docker run --rm -it -v /home/user/cross-ws/:/mnt/host -w /root ros2-cross-compile/arm64v8
+docker run --rm -it -v /mnt/vmpath:/home/user/cross-ws/ -w /root ros2-cross-compile/arm64v8
 ```
 
 ### Commands
