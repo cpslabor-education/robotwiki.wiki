@@ -52,6 +52,10 @@ Install libconsole-bridge:
 ```bash
 apt install -y libconsole-bridge-dev
 ```
+Install format packages, like YAML:
+```bash
+apt install libyaml-dev
+```
 
 Install Python packages:
 ```bash
