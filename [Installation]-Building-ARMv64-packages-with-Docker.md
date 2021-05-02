@@ -50,7 +50,7 @@ apt update && apt install -y \
 ```
 Install libconsole-bridge:
 ```bash
-apt install libconsole-bridge-dev
+apt install -y libconsole-bridge-dev
 ```
 
 Install Python packages:
