@@ -48,6 +48,10 @@ apt update && apt install -y \
   python3-vcstool \
   wget
 ```
+Install libconsole-bridge:
+```bash
+apt install libconsole-bridge-dev
+```
 
 Install Python packages:
 ```bash
