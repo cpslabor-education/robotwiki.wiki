@@ -82,7 +82,7 @@ Assumingly, you will not need RVIZ2, image_tools, visualization and ROS1 bridge,
 touch src/ros2/rviz/COLCON_IGNORE && touch src/ros2/rviz/AMENT_IGNORE
 touch src/ros2/demos/COLCON_IGNORE && touch src/ros2/demos/AMENT_IGNORE
 touch src/ros/ros_tutorials/COLCON_IGNORE && touch src/ros/ros_tutorials/AMENT_IGNORE
-touch src/ros2/ros1_bridge/COLCON_IGNORE && src/ros2/ros1_bridge/AMENT_IGNORE
+touch src/ros2/ros1_bridge/COLCON_IGNORE && touch src/ros2/ros1_bridge/AMENT_IGNORE
 touch src/ros-visualization/COLCON_IGNORE && touch src/ros-visualization/AMENT_IGNORE
 ```
 You can ignore Connext and CycloneDDS if you will rely on FastRTPS:
