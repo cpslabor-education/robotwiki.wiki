@@ -33,3 +33,8 @@ Add Eigen to the project:
 find_package(Eigen3 REQUIRED)
 include_directories(${EIGEN3_INCLUDE_DIR})
 ```
+## Use only one thread on build
+Build package on ONE thread (ROS 2 Foxy):
+``bash
+MAKEFLAGS="-j1 -l1" colcon build --executor sequential
+```
