@@ -8,13 +8,19 @@ sudo zypper install -t pattern devel_basis
 ```
 ROS2 direct depndencies:
 ```bash
-sudo zypper install eigen3-devel cmake libyaml-devel cppcheck opencv-devel \
-                    wget tinyxml2-devel libXaw-devel git make autoconf make \
-                    automake python3-pytest python3-pytest-cov \ 
-                    python3-pytest-mock python3-pytest-runner python3-nose \
-                    python3-mock python3-lxml python3-devel python3-pydocstyle \
-                    python3-devel python3-mypy python3-flake8 \
-                    python3-flake8-import-order uncrustify -y
+sudo zypper install eigen3-devel cmake libyaml-devel cppcheck opencv-devel wget tinyxml2-devel libXaw-devel git make autoconf make automake python3-pytest python3-pytest-cov python3-pytest-mock python3-pytest-runner python3-nose python3-mock python3-lxml python3-devel python3-pydocstyle python3-devel python3-mypy python3-flake8 python3-flake8-import-order uncrustify python3-sip
+```
+Install some additional dependencies:
+```
+sudo zypper install liblog4cxx-devel libglfw-devel libcurl-devel freetype-devel freetype2-devel
+```
+Install Qt5 dependencies:
+```bash
+sudo zypper install libQt5Core-devel libqt5-qttools libQt5Widgets-devel
+```
+Install Ogre (for RViz):
+```bash
+sudo zypper install libOgreMain-devel ogre-demos-devel
 ```
 
 ## Install third-party dependencies
