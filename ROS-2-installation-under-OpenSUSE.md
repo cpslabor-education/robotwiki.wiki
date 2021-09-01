@@ -74,9 +74,8 @@ Might need an upgrade for pytest:
 ```bash
 sudo -H pip3 install pytest -U
 ```
-```
 Install colcon:
-```
+```bash
 sudo -H pip3 install colcon-common-extensions
 ```
 Start building ROS 2 workspace:
