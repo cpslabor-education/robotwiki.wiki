@@ -6,7 +6,7 @@ Follow the instructions here, for a relatively small installation bundle (~4-5 G
 You can alternatively setup by using the detailed description listed on [https://docs.ros.org/en/foxy/Installation/Windows-Install-Binary.html](https://docs.ros.org/en/foxy/Installation/Windows-Install-Binary.html), but for most use-cases the Microsoft bundle is sufficient enough.
 
 ### Preliminary steps for Gazebo
-
+In your user, make a new folder in the __.gazebo__ folder, called as __models__. This is where the client will download the mdoels from Ignition servers.
 
 ## Starting Gazebo
 After successful installation, you can start Gazebo.
