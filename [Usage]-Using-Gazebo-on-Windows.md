@@ -29,4 +29,12 @@ set "SDF_PATH=c:\opt\ros\foxy\x64\share\sdformat\1.6"
 gzclient
 ```
 
+### Update paths (WIP)
+It should be noted, that the Windows bundle does not set Gazebo model path to your user folder. As of October of 2021, you have to set it by yourself.
+Concatenate the following variables:
+```cmd
+set GAZEBO_RESOURCE_PATH=%GAZEBO_RESOURCE_PATH%;c:\Users\keret\.gazebo\models\
+set GAZEBO_MODEL_PATH=%GAZEBO_MODEL_PATH%;c:\Users\keret\.gazebo\models\
+```
+
 ## Gazebo and ROS 2
