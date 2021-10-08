@@ -35,6 +35,7 @@ Concatenate the following variables:
 ```cmd
 set GAZEBO_RESOURCE_PATH=%GAZEBO_RESOURCE_PATH%;c:\Users\keret\.gazebo\models\
 set GAZEBO_MODEL_PATH=%GAZEBO_MODEL_PATH%;c:\Users\keret\.gazebo\models\
+set OGRE_RESOURCE_PATH=%OGRE_RESOURCE_PATH%;c:\Users\keret\.gazebo\models\
 ```
 
 ## Gazebo and ROS 2
