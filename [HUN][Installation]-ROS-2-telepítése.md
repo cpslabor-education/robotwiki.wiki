@@ -19,6 +19,14 @@ Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManage
 ```powershell
 choco -
 ```
+Ha a git-et esetleg nem telepítettük fel, tegyük meg a következő paranccsal:
+```powershell
+choco upgrade git -y
+```
+Ellenőrizzük, a megfelelő verziójú csomag települt fel:
+```powershell
+git --version
+```
 
 A choco és a Visual Studio telepítését követően feltelepíthető az ROS2. Ehhez először indítsuk el az __x64 Native Tools Command Prompt for VS 2019__ command promptot. Ezután a következő parancsok kiadására van szükség:
 ```powershell
