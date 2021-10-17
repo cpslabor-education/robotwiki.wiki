@@ -28,6 +28,15 @@ Ellenőrizzük, a megfelelő verziójú csomag települt fel:
 git --version
 ```
 
+Amennyiben hibát ír ki a git verzió tesztelésekor, be kell tenni a PATH-ba ezt a két mappát:
+`C:\Program Files\Git\bin\`
+`C:\Program Files\Git\cmd\`
+Windows 10 rendszerben a menete:
+- Start menüben kerresünk rá és nyissuk meg: A rendszer környezeti változóinak módosítása
+- Jobb alul "Környezeti változók..." gomb
+- A rendszerváltozók alatt az "Új..." gomb és a megnyíló ablakba be kell írni a szükséges elérési utakat.
+- A PowerShell újraindítása után már működnie kell a verzió lekérésnek.
+
 A choco és a Visual Studio telepítését követően feltelepíthető az ROS2. Ehhez először indítsuk el az __x64 Native Tools Command Prompt for VS 2019__ command promptot. Ezután a következő parancsok kiadására van szükség:
 ```powershell
 mkdir c:\opt\chocolatey
