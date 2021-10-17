@@ -28,7 +28,7 @@ Ellenőrizzük, a megfelelő verziójú csomag települt fel:
 git --version
 ```
 
-Amennyiben hibát ír ki a git verzió tesztelésekor, be kell tenni a PATH-ba a `C:\Program Files\Git\bin\` és a `C:\Program Files\Git\cmd\` mappát.
+Amennyiben hibát ír ki a git verzió tesztelésekor, be kell tenni a PATH-ba a\ `C:\Program Files\Git\bin\` és a `C:\Program Files\Git\cmd\` mappát.
 Windows 10 rendszerben a menete:
 - Start menüben kerresünk rá és nyissuk meg: A rendszer környezeti változóinak módosítása
 - Jobb alul `Környezeti változók...` gomb
