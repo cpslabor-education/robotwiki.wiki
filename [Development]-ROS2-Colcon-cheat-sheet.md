@@ -38,3 +38,8 @@ Build package on ONE thread (ROS 2 Foxy):
 ```bash
 MAKEFLAGS="-j1 -l1" colcon build --executor sequential
 ```
+
+## Explicitly enable colcon debug output
+```
+colcon build --event-handlers console_direct+
+```
