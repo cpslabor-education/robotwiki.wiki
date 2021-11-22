@@ -1,5 +1,8 @@
 # Cross compiling of ROS 2 using EV3DEV Docker image
 
+## Up-to-date link to the documentation
+Most recent version of this documentation is updated here: https://github.com/robotlabor-education/robotwiki/blob/main/robots/ev3/compile_ros2.md
+
 ## Cross compilation of ROS 2 for BeagleBone
 Install docker on Ubuntu e.g. according to this link: https://docs.docker.com/engine/install/ubuntu/
 
