@@ -19,7 +19,7 @@ Quick Reference: [Quick Reference](https://github.com/cpslabor-education/robotwi
   * General Linux tricks
     * [GRUB boot repair](https://github.com/cpslabor-education/robotwiki/wiki/%5BInstallation%5D%5BLinux%5D-GRUB-Boot-repair)
 * Windows
-  * [Building on Windows using Ninja](https://github.com/cpslabor-education/robotwiki/wiki/%5BInstallation%5D-Installation-from-source-on-Windows-using-Ninja.md)
+  * [Building on Windows using Ninja](https://github.com/cpslabor-education/robotwiki/wiki/%5BInstallation%5D-Installation-from-source-on-Windows-using-Ninja)
 </details>
 
 <details> 
