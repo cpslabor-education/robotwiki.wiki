@@ -8,15 +8,18 @@ Quick Reference: [Quick Reference](https://github.com/cpslabor-education/robotwi
 <summary>Installation description</summary>
 
 * 🇭🇺 [ROS2 telepítése](https://github.com/cpslabor-education/robotwiki/wiki/%5BHUN%5D%5BInstallation%5D-ROS-2-telep%C3%ADt%C3%A9se)
-* Distributions
-  * [OpenSuSE](https://github.com/cpslabor-education/robotwiki/wiki/ROS-2-installation-under-OpenSUSE)
-  * Embedded
-    * [ARM64 building with Docker](https://github.com/cpslabor-education/robotwiki/wiki/%5BInstallation%5D-Building-ARMv64-packages-with-Docker)
-    * [Cross compiling ROS2 with EV3DEV Docker image](https://github.com/cpslabor-education/robotwiki/wiki/%5BInstallation%5D-Cross-compiling-ROS-2-with-EV3DEV-docker-image)
-    * [WIP BeagleBone RT-Linux](https://github.com/cpslabor-education/robotwiki/wiki/%5BWork-in-progress%5D%5BInstallation%5D-BeagleBone-ROS2---Real-time-linux-(Custom-rootfs-included))
+* Linux
+  * Distributions
+    * [OpenSuSE](https://github.com/cpslabor-education/robotwiki/wiki/ROS-2-installation-under-OpenSUSE)
+    * Embedded
+      * [ARM64 building with Docker](https://github.com/cpslabor-education/robotwiki/wiki/%5BInstallation%5D-Building-ARMv64-packages-with-Docker)
+      * [Cross compiling ROS2 with EV3DEV Docker image](https://github.com/cpslabor-education/robotwiki/wiki/%5BInstallation%5D-Cross-compiling-ROS-2-with-EV3DEV-docker-image)
+      * [WIP BeagleBone RT-Linux](https://github.com/cpslabor-education/robotwiki/wiki/%5BWork-in-progress%5D%5BInstallation%5D-BeagleBone-ROS2---Real-time-linux-(Custom-rootfs-included))
   * [General tricks of ROS2 installation](https://github.com/cpslabor-education/robotwiki/wiki/%5BInstallation%5D-Installation-tricks-of-ROS-2)
   * General Linux tricks
     * [GRUB boot repair](https://github.com/cpslabor-education/robotwiki/wiki/%5BInstallation%5D%5BLinux%5D-GRUB-Boot-repair)
+* Windows
+  * [Building on Windows using Ninja](https://github.com/cpslabor-education/robotwiki/wiki/%5BInstallation%5D-Installation-from-source-on-Windows-using-Ninja.md)
 </details>
 
 <details> 
