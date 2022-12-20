@@ -2,6 +2,9 @@ Wiki home page: [Home](https://github.com/cpslabor-education/robotwiki/wiki)
 Quick Reference: [Quick Reference](https://github.com/cpslabor-education/robotwiki/wiki/ROS-2---Quick-reference)
 
 * ROS 2
+  <details>
+  <summary>ROS2 content</summary>
+  # ROS2 content
   * Installation
     * 🇭🇺 [ROS2 telepítése](https://github.com/cpslabor-education/robotwiki/wiki/%5BHUN%5D%5BInstallation%5D-ROS-2-telep%C3%ADt%C3%A9se)
     * Distributions
@@ -38,4 +41,5 @@ Quick Reference: [Quick Reference](https://github.com/cpslabor-education/robotwi
       * [Using Gazebo on Windows](https://github.com/cpslabor-education/robotwiki/wiki/%5BUsage%5D-Using-Gazebo-on-Windows)
   * Deployment
     * [Creating ROS2 Linux services](https://github.com/cpslabor-education/robotwiki/wiki/%5BDeployment%5D-Creating-ROS-2-Linux-services)
+  </details>
   
