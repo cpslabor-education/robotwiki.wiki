@@ -35,3 +35,18 @@ And check some topics available:
 ```cmd
 ros2 topic list
 ```
+
+## When using multiple Qt installations (Qt5 & Qt6) on Windows
+Issue source: https://github.com/cyberbotics/webots/issues/6140
+
+Start Powershell, and unset the following variables:
+```
+$env:Qt5_DIR=''
+$env:QT_QPA_PLATFORM_PLUGIN_PATH=''
+```
+Then start in the same terminal:
+```
+& 'C:\Program Files\Webots\Webots.lnk'
+```
+Enjoy the scenery:
+![image](https://github.com/cpslabor-education/robotwiki/assets/2454479/ff6c5deb-8cd6-4cc9-81d3-37e542a1f1fd)
